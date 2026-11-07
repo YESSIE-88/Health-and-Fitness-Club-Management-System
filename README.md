@@ -1,4 +1,4 @@
-k# Health & Fitness Club Management System
+Health & Fitness Club Management System
 COMP 3005 final project.
 
 ## Files
