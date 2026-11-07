@@ -1,0 +1,1 @@
+-- DDL: tables, constraints, view, trigger, index
