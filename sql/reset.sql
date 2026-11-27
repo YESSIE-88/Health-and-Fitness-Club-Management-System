@@ -1,5 +1,7 @@
 -- reset: drop for clean demos
 
+DROP VIEW  IF EXISTS member_dashboard_view;
+
 DROP TABLE IF EXISTS class_registration CASCADE;
 DROP TABLE IF EXISTS group_class        CASCADE;
 DROP TABLE IF EXISTS pt_session         CASCADE;
